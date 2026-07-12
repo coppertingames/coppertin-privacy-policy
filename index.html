@@ -14,6 +14,7 @@
   @media (prefers-color-scheme: dark) {
     body { color: #e6e6e6; background: #16181c; }
     a { color: #7db4ff; }
+    code { background: #2a2d33; }
   }
   h1 { font-size: 1.9rem; margin-bottom: .25rem; }
   h2 { font-size: 1.25rem; margin-top: 2.2rem; border-bottom: 1px solid rgba(128,128,128,.25); padding-bottom: .3rem; }
@@ -21,27 +22,36 @@
   code { padding: .1rem .35rem; border-radius: 4px; background: #ececec; font-size: .9em; }
   ul { padding-left: 1.3rem; }
   footer { margin-top: 3rem; font-size: .85rem; color: #888; }
+  .callout {
+    border-left: 3px solid #c9a227; padding: .75rem 1rem; margin: 1.25rem 0;
+    background: rgba(201,162,39,.08); border-radius: 0 4px 4px 0;
+  }
 </style>
 </head>
 <body>
   <h1>Privacy Policy for CopperTin</h1>
 
-  <p class="meta">Last updated: 11 July 2026</p>
+  <p class="meta">Last updated: 12 July 2026</p>
 
   <p>
     This Privacy Policy describes how <strong>CopperTin</strong> ("the app", "we", "us")
-    handles information when you use it. CopperTin is a single-player fantasy
-    role-playing game developed by an independent developer based in Belgium. Your privacy
-    matters to us: the game is designed to work entirely on your device, it shows no ads,
-    runs no analytics, and we never sell data.
+    handles information when you use it. CopperTin is a fantasy role-playing game developed
+    by an independent developer based in Belgium. Your privacy matters to us: the game shows
+    no ads, runs no analytics, and we never sell data.
+  </p>
+
+  <p>
+    CopperTin is <strong>offline-first</strong>. The game is fully playable with no internet
+    connection and without an account. Two optional online features — <strong>cloud save</strong>
+    and the <strong>hiscores leaderboard</strong> — send data off your device. Both are opt-in,
+    and both are described below.
   </p>
 
   <h2>1. Information we collect</h2>
   <p>
-    CopperTin does not require an account and is fully playable offline.
-    All game data — your character, skills, inventory, progress, and settings — is stored
-    in an <strong>encrypted save file locally on your device</strong>. It leaves your device
-    only if you use the optional cloud save feature described below.
+    All game data — your character, skills, inventory, progress, and settings — is stored in
+    an <strong>encrypted save file locally on your device</strong>. It leaves your device only
+    if you use one of the optional online features described in sections 2, 3 and 4.
   </p>
 
   <h2>2. Cloud save (optional)</h2>
@@ -59,14 +69,66 @@
         when restoring a save.</li>
   </ul>
   <p>
-    This data is used solely to provide the cloud save feature. Unity acts as our processor
-    for this data; their handling is described in the
-    <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. Unity may
-    store this data on servers outside your country; Unity's safeguards for international
-    transfers are described in their policy.
+    This data is used solely to provide the cloud save feature. Your save file is never
+    decrypted by us or by Unity.
   </p>
 
-  <h2>3. Unity Player Account (optional)</h2>
+  <h2>3. Hiscores leaderboard (optional)</h2>
+
+  <div class="callout">
+    <strong>This feature makes some of your information public.</strong> If you choose a
+    hiscores name, that name, your total experience, and your rank are visible to other
+    CopperTin players. Please do not use your real name, or any name that identifies you.
+  </div>
+
+  <p>
+    You are asked once whether you want to join the hiscores. If you decline, nothing in this
+    section applies and you are not asked again. If you join, the following is stored on
+    Unity's servers and is <strong>publicly visible to other players</strong>:
+  </p>
+  <ul>
+    <li>The <strong>hiscores name you choose</strong> (Unity adds a numeric suffix such as
+        <code>#1234</code> to keep names distinct);</li>
+    <li>Your <strong>total experience</strong> and your <strong>rank</strong>.</li>
+  </ul>
+  <p>
+    In addition, the following is stored but is <strong>not</strong> shown to other players.
+    It is used only to check that a submitted score is plausible, so that the leaderboard is
+    not trivially cheated:
+  </p>
+  <ul>
+    <li>Your experience per skill, your total in-game playtime, and the time of your last
+        submission.</li>
+  </ul>
+  <p>
+    Your save file is <em>never</em> uploaded for this purpose.
+  </p>
+  <p>
+    Leaderboard information is not encrypted, because it is public by design.
+  </p>
+
+  <h2>4. Reporting and blocking (optional)</h2>
+  <p>
+    Because hiscores names are chosen by players and shown to others, CopperTin provides
+    tools to deal with offensive names:
+  </p>
+  <ul>
+    <li><strong>Automatic filtering.</strong> Names are filtered for offensive and
+        impersonating content before they are shown to anyone.</li>
+    <li><strong>Reporting.</strong> If you report a name, we store the anonymous player ID of
+        the reporter (you), the anonymous player ID of the reported player, and the time of
+        the report. Reports are used only to review and hide offensive names. A name reported
+        by several different players is hidden automatically, pending review.</li>
+    <li><strong>Blocking.</strong> Blocking happens entirely on your device. The list of
+        players you have blocked is stored in your local save file and is
+        <strong>never sent to us or to Unity</strong>.</li>
+  </ul>
+  <p>
+    Report records are kept for as long as needed to review them, and for up to 12 months
+    afterwards to identify repeat behaviour.
+  </p>
+
+  <h2>5. Unity Player Account (optional)</h2>
   <p>
     To move your save between devices or protect it across reinstalls, you can optionally
     link a <strong>Unity Player Account</strong>. This account is created with and managed
@@ -77,48 +139,78 @@
     Unity's own account tools.
   </p>
 
-  <h2>4. Permissions</h2>
+  <h2>6. Who processes this data</h2>
+  <p>
+    The online features above are provided using <strong>Unity Gaming Services</strong>
+    (Unity Authentication, Unity Cloud Save, Unity Cloud Code, and Unity Leaderboards),
+    operated by Unity Technologies, which acts as our processor. Their handling is described
+    in the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. Unity
+    may store this data on servers outside your country; Unity's safeguards for international
+    transfers are described in their policy.
+  </p>
+
+  <h2>7. Permissions</h2>
   <p>
     CopperTin requests only the minimum permissions needed to function. Network access is
-    used only for the optional cloud save feature. The app does <strong>not</strong>
-    request access to your contacts, location, camera, microphone, photos, or files beyond
-    its own save data.
+    used only for the optional cloud save and hiscores features. The app does
+    <strong>not</strong> request access to your contacts, location, camera, microphone,
+    photos, or files beyond its own save data.
   </p>
 
-  <h2>5. Legal basis, retention, and deletion</h2>
+  <h2>8. Legal basis, retention, and deletion</h2>
+  <p>Where the GDPR applies:</p>
+  <ul>
+    <li><strong>Cloud save</strong> is processed because it is necessary to provide the
+        feature you asked for (Art. 6(1)(b) — performance of a contract).</li>
+    <li><strong>Hiscores</strong> are processed on the basis of your <strong>consent</strong>
+        (Art. 6(1)(a)), given when you choose a hiscores name. You may withdraw that consent
+        at any time by leaving the hiscores from the game's Hiscores screen, which removes
+        your name and score from the leaderboard.</li>
+    <li><strong>Reports</strong> are processed on the basis of our legitimate interest
+        (Art. 6(1)(f)) in keeping the leaderboard free of offensive content.</li>
+  </ul>
   <p>
-    Where the GDPR applies, cloud save data is processed because it is necessary to provide
-    the feature you asked for (Art. 6(1)(b) — performance of a contract). Cloud save and
-    account linking are optional; the game is fully playable without either.
+    All online features are optional; the game is fully playable without any of them.
   </p>
   <p>
-    Cloud save data is kept for as long as you use the feature. You can delete your local
-    save from the game's settings at any time. To have your cloud data deleted, contact us
-    at the address below, or delete your Unity Player Account via Unity's account
-    management. We honour deletion requests within 30 days.
+    You can delete your local save from the game's settings at any time. To have your cloud
+    save data deleted, contact us at the address below, or delete your Unity Player Account
+    via Unity's account management. To be removed from the leaderboard, leave the hiscores
+    in-game or contact us. We honour deletion requests within 30 days.
   </p>
 
-  <h2>6. Children's privacy</h2>
+  <h2>9. Children's privacy</h2>
   <p>
     CopperTin is suitable for a general audience and does not knowingly collect personal
-    information from children. Cloud save stores only the anonymous game data described
-    above. Parents or guardians with questions can contact us at the address below.
+    information from children.
   </p>
-
-  <h2>7. Third-party services</h2>
   <p>
-    Other than Unity Gaming Services (used solely for the optional cloud save and account
-    linking described above), CopperTin does not integrate advertising networks, analytics
-    services, or other third-party SDKs that collect data.
+    Please note that the <strong>hiscores feature displays a player-chosen name publicly</strong>.
+    Parents and guardians should be aware of this before a child joins the hiscores, and should
+    ensure the chosen name does not identify the child. The feature is entirely optional and the
+    game is complete without it. If you believe a child has joined the hiscores with an
+    identifying name, contact us at the address below and we will remove it.
   </p>
 
-  <h2>8. Data security</h2>
+  <h2>10. Third-party services</h2>
   <p>
-    Your save file is encrypted (AES-256) both on your device and in cloud storage. Local
-    data security is additionally tied to your device's own protections.
+    Other than Unity Gaming Services (used for the optional features described above),
+    CopperTin does not integrate advertising networks, analytics services, or other
+    third-party SDKs that collect data.
   </p>
 
-  <h2>9. Changes to this policy</h2>
+  <h2>11. Data security</h2>
+  <p>
+    Your save file is encrypted (AES-256) both on your device and in cloud storage, and is
+    never decrypted on our servers. Local data security is additionally tied to your device's
+    own protections.
+  </p>
+  <p>
+    Leaderboard information (your chosen name, total experience, and rank) is
+    <strong>intentionally public</strong> and is therefore not private or encrypted.
+  </p>
+
+  <h2>12. Changes to this policy</h2>
   <p>
     We may update this Privacy Policy from time to time. Changes will be posted on this
     page with an updated "Last updated" date. Significant changes affecting data handling —
@@ -126,9 +218,10 @@
     they take effect.
   </p>
 
-  <h2>10. Contact</h2>
+  <h2>13. Contact</h2>
   <p>
-    If you have any questions about this Privacy Policy, contact the developer at:<br>
+    If you have any questions about this Privacy Policy, or wish to report an offensive
+    hiscores name, contact the developer at:<br>
     <strong>coppertingames@gmail.com</strong>
   </p>
 
